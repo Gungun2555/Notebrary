@@ -1,0 +1,175 @@
+/* Global Theme Setup */
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: "Georgia", serif;
+  background: #151c23;
+  color: white;
+}
+
+/* Hero Section */
+.hero {
+  background: url("/assets/images/header.png") no-repeat center center/cover;
+  color: #d6ab7b;
+  padding: 6rem 2rem;
+  min-height: 60vh;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  text-align: left;
+}
+
+.hero .overlay {
+  max-width: 600px;
+  padding-right: 2rem;
+  word-wrap: break-word;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+.main-title {
+  color: #c69c6d;
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  color: white;
+  font-size: 1.2rem;
+  max-width: 800px;
+  font-weight: 500;
+}
+
+/* Book List Container */
+.book-list {
+  padding: 2rem;
+  background-color: #151c23;
+}
+
+/* Book Card */
+.cart {
+  display: flex;
+  flex-direction: row;
+  background-color: #c69c6d;
+  border-radius: 15px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  gap: 2rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  align-items: flex-start;
+}
+
+/* Image Styling */
+.book-cover img {
+  width: 160px;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Book Info Section */
+.book-entry {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.book-title {
+  font-size: 1.5rem;
+  color: black;
+  margin: 0 0 0.5rem 0;
+}
+
+.book-notes,
+.book-entry p {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: rgb(58, 57, 57);
+}
+
+.book-entry strong {
+  color: black;
+}
+
+/* Buttons */
+.button-container {
+  display: flex;
+  gap: 1rem;
+  justify-content: left;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.delete-btn,
+.edit-btn,
+.add-btn {
+  background-color: #000;
+  color: white;
+  font-weight: 100;
+  border: none;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  border-radius: 7%;
+}
+
+.add-btn {
+  background-color: #c69c6d;
+  color: black;
+}
+
+.add-btn:hover {
+  background-color: #b78c5e;
+  transform: scale(1.05);
+  color: #fff;
+}
+
+.edit-btn:hover {
+  background-color: green;
+  transform: scale(1.05);
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background-color: rgb(246, 74, 74);
+  transform: scale(1.05);
+}
+
+/* Dropdown Container Styling */
+.dropdown-container {
+  padding: 2rem;
+  background-color: #151c23; /* Match theme */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Georgia", serif;
+  color: #d4b07a;
+  margin-top: 3rem;
+}
+
+.dropdown-container label {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #d4b07a;
+}
+
+.dropdown-container select {
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 2px solid #d4b07a;
+  border-radius: 10px;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  min-width: 220px;
+  transition: 0.3s ease;
+}
+
+.dropdown-container select:hover,
+.dropdown-container select:focus {
+  border-color: #e0c28c;
+  background-color: #292929;
+  outline: none;
+}

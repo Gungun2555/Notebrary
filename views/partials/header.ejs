@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="hero">
+        <div class="overlay">
+            <h1 class="main-title">Welcome to Notebrary</h1>
+            <h2 class="subtitle">
+                Dive into the world of
+                <span style="
+                      color: #d6ab7b; 
+                      font-family: 'Georgia', serif; 
+                      font-style: italic; 
+                      font-weight: bold;
+                      transition: color 0.3s ease;
+                      cursor: pointer;" onmouseover="this.style.color='#fff';"
+                    onmouseout="this.style.color='#f5c36e';">
+                    <%= name %>
+                </span>’s stories
+            </h2>
+            <form action="/add" method="get">
+                <button class="add-btn" type="submit">Add Book</button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
