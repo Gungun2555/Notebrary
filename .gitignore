@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+
+# Ignore environment variables
+.env
+
+# Ignore build and dist folders
+build/
+dist/
+
+# Ignore logs
+*.log
+
+# System/Editor files
+.DS_Store
+.vscode/
+.idea/
